@@ -1,0 +1,340 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+.coverage/
+*.cover
+.hypothesis/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.py,cover
+htmlcov/
+.tox/
+.nox/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+.vercel/
+.turbo/
+
+# Production
+*.pid
+*.seed
+*.pid.lock
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env*.local
+
+# IDE and Editor
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDouble
+.LSOverride
+Icon
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+.tscache/
+
+# Package managers
+package-lock.json.backup
+yarn.lock.backup
+pnpm-lock.yaml.backup
+
+# Misc
+*.log
+*.csv
+*.dat
+*.out
+*.gz
+*.zip
+*.tar
+*.rar
+*.7z
+.cache/
+.parcel-cache/
+.temp/
+.tmp/
+tmp/
+temp/
+
+# Database
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.cer
+
+# Backups
+*.bak
+*.backup
+*.old
+*backup*
+*~
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.exe
+*.dll
+*.app
+*.jar
+*.war
+*.ear
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+logs/
+*.log.*
+
+# Static files
+staticfiles/
+media/
+
+# Serverless
+.serverless/
+.aws-sam/
+
+# Firebase
+.firebase/
+.firebaserc
+
+# Netlify
+.netlify/
+
+# Gatsby
+.cache/
+public/
+
+# Nuxt.js
+.nuxt/
+
+# Vuepress
+.vuepress/dist
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Kubernetes
+kubeconfig
+
+# Elastic Beanstalk
+.elasticbeanstalk/
+
+# Google Cloud
+.gcloudignore
+
+# Azure
+.azure/
+
+# AWS
+.aws/
+
+# Sentry
+.sentryclirc
+
+# Storybook
+storybook-static/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Jest
+jest_html_report/
+
+# PWA
+**/public/sw.js
+**/public/workbox-*.js
+**/public/worker-*.js
+**/public/sw.js.map
+**/public/workbox-*.js.map
+**/public/worker-*.js.map
+
+# Webpack
+.webpack/
+
+# Rollup
+.rollup.cache/
+
+# Parcel
+.parcel-cache/
+
+# Expo
+.expo/
+.expo-shared/
+
+# React Native
+*.hprof
+.gradle/
+local.properties
+*.iml
+.idea/gradle.xml
+.idea/libraries
+/ios/Pods/
+/android/app/debug
+/android/app/release
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Ruby
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+
+# Rust
+target/
+Cargo.lock
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+go.sum
+
+# Java
+*.class
+*.war
+*.ear
+*.jar
+hs_err_pid*
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# C/C++
+*.o
+*.a
+*.so
+*.lo
+*.la
+*.al
+*.libs
+*.deps
+*.dirstamp
+
+# Ignore lock files in monorepos (uncomment if needed)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
